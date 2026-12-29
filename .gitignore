@@ -483,5 +483,8 @@ $RECYCLE.BIN/
 # Vim temporary swap files
 *.swp
 
-# version useless
+# version useless or bkp
 Program.Console.txt
+*.zip
+*.zipf
+bookmarks.json
